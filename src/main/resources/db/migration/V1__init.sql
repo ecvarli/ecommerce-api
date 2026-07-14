@@ -1,0 +1,2 @@
+-- Initial Flyway migration.
+-- Domain tables will be added in follow-up migrations.
